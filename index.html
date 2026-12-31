@@ -5,7 +5,7 @@
 *{box-sizing:border-box}body{margin:0;background:#f3f6fa;color:#152e49;font:15px/1.5 system-ui,sans-serif}
 header{background:#102943;color:white}nav,.row{display:flex;align-items:center;gap:14px;flex-wrap:wrap}nav{height:76px;font-size:13px}strong{letter-spacing:2px;font-size:23px}nav span{border-left:1px solid #456079;padding-left:16px;color:#d2dfed}small{margin-left:auto;color:#9fe5d6;font-size:13px}
 main{min-width:0;padding:32px clamp(16px,2vw,36px)}h1{font-size:clamp(28px,4vw,38px);letter-spacing:-1.4px;margin:0}p{color:#566c82;margin:5px 0 26px}section{background:white;border:1px solid #dce4ed;border-radius:16px;padding:26px;margin-bottom:22px;box-shadow:0 4px 14px #112c4805}h2{font-size:18px;margin:0 auto 0 0}button,.choose{font:600 14px system-ui;color:white;background:#00766e;padding:13px 20px;border:none;border-radius:8px;cursor:pointer}button:hover{background:#005b56}button:disabled{background:#dce5ee;color:#566a80;cursor:default}#reset{color:#50677d;background:white;padding:8px}
-#files{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:22px 0}label{text-align:center;padding:24px 10px;background:#f8fafc;border:1.5px dashed #b6c7d7;border-radius:12px;cursor:pointer;overflow-wrap:anywhere}label:hover,label:focus-within,.ready,.drag{border-color:#009786;background:#effbf8}label b{display:block;font-size:17px;margin:9px 0 3px}label span,#status,#summary{font-size:13px;color:#526980}input{position:absolute;opacity:0;width:1px;height:1px}.choose{display:block;width:max-content;margin:18px auto 0;color:#006f66;border:1px solid #b3d9d4;background:white;padding:8px 16px}#status{margin-right:auto}#summary{margin-top:14px}#preview{overflow:auto;max-height:calc(100dvh - 215px);min-height:0}table{border-collapse:collapse;width:100%;white-space:nowrap;font-size:13px;margin-top:16px}td,th{padding:10px;border-bottom:1px solid #e2eaf2;text-align:left}th{background:#edf3f8;position:sticky;top:0}details{background:#fff5df;color:#87480a;border-radius:8px;padding:12px;margin-top:12px;max-height:180px;overflow:auto;font-size:14px}summary{cursor:pointer;font-weight:600}footer{text-align:center;font-size:13px;color:#556d82}svg{vertical-align:middle}
+#files{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));gap:18px;margin:22px 0}label{text-align:center;padding:24px 10px;background:#f8fafc;border:1.5px dashed #b6c7d7;border-radius:12px;cursor:pointer;overflow-wrap:anywhere}label:hover,label:focus-within,.ready,.drag{border-color:#009786;background:#effbf8}label b{display:block;font-size:17px;margin:9px 0 3px}label span,#status,#summary{font-size:13px;color:#526980}input{position:absolute;opacity:0;width:1px;height:1px}.choose{display:block;width:max-content;margin:18px auto 0;color:#006f66;border:1px solid #b3d9d4;background:white;padding:8px 16px}#status{margin-right:auto}#summary{margin-top:14px}#preview{overflow:auto;max-height:calc(100dvh - 215px);min-height:0}table{border-collapse:collapse;width:100%;white-space:nowrap;font-size:13px;margin-top:16px}td,th{padding:10px;border-bottom:1px solid #e2eaf2;text-align:left}th{background:#edf3f8;position:sticky;top:0}details{background:#fff5df;color:#87480a;border-radius:8px;padding:12px;margin-top:12px;max-height:180px;overflow:auto;font-size:14px}summary{cursor:pointer;font-weight:600}footer{text-align:center;font-size:13px;color:#556d82}svg{vertical-align:middle}
 @media(max-width:720px){#files{grid-template-columns:1fr}section{padding:16px}label{padding:14px}nav span{display:none}}
 body{display:grid;grid-template-columns:212px minmax(0,1fr)}
 header{position:sticky;top:0;height:100dvh;z-index:3}
@@ -114,7 +114,7 @@ https://github.com/nodeca/pako/blob/main/LICENSE
  */function n(e){return e>=65&&e<=90||95===e||e>=97&&e<=122||e>=192&&e<=214||e>=216&&e<=246||e>=248&&e<=767||e>=880&&e<=893||e>=895&&e<=8191||e>=8204&&e<=8205||e>=8304&&e<=8591||e>=11264&&e<=12271||e>=12289&&e<=55295||e>=63744&&e<=64975||e>=65008&&e<=65533||e>=65536&&e<=983039}Object.defineProperty(r,"__esModule",{value:!0}),r.NC_NAME_START_CHAR="A-Z_a-z\xc0-\xd6\xd8-\xf6\xf8-\u02ff\u0370-\u037d\u037f-\u1fff\u200c-\u200d\u2070-\u218f\u2c00-\u2fef\u3001-\ud7ff\uf900-\ufdcf\ufdf0-\ufffd\ud800\udc00-\udb7f\udfff",r.NC_NAME_CHAR="-"+r.NC_NAME_START_CHAR+".0-9\xb7\u0300-\u036f\u203f-\u2040",r.NC_NAME_START_CHAR_RE=new RegExp("^["+r.NC_NAME_START_CHAR+"]$","u"),r.NC_NAME_CHAR_RE=new RegExp("^["+r.NC_NAME_CHAR+"]$","u"),r.NC_NAME_RE=new RegExp("^["+r.NC_NAME_START_CHAR+"]["+r.NC_NAME_CHAR+"]*$","u"),r.isNCNameStartChar=n,r.isNCNameChar=function(e){return n(e)||45===e||46===e||e>=48&&e<=57||183===e||e>=768&&e<=879||e>=8255&&e<=8256}},{}]},{},[15])(15)}));
 
 </script><script>
-const $=id=>document.getElementById(id), data=[null,null,null], versions=[0,0,0]
+const $=id=>document.getElementById(id), data=[null,null,null], versions=[0,0,0,0]
 const headers='RefNumber|Customer|TxnDate|AR Account|PrivateNote|Address Line1|Address Line 2|City1|RegionCode|CountryCode|Postal Code|TaxRate|LineItem|LineQty|LineDesc|LineUnitPrice(USD)|LineAmount(USD)|LineTax|Print|CheckPoint'.split('|')
 const required='Order #|Order date|Customer Name|Original Skubana Order #|Site for Original Order|In State / Out of State?|Item Codes|Tracking|QB Entry Date'.split('|')
 const key=s=>s.replace(/\s/g,'').toUpperCase()
@@ -134,7 +134,7 @@ async function read(file,i){
    if(!cols){
     const labels=[]
     row.eachCell((c,j)=>labels[j]=key(value(c)).replace(/[?#]/g,''))
-    const fields=[required,['Item','Item'],['Customer']][i]
+    const fields=[required,['Item','Item'],['Customer'],['Kit Codes','Items']][i]
     const indices=fields.map((f,k)=>labels.indexOf(key(f).replace(/[?#]/g,''),i===1&&k?labels.indexOf('ITEM')+1:1))
     if(indices.every(x=>x>0))cols=indices
     return
@@ -149,7 +149,7 @@ async function read(file,i){
   })
   if(cols&&rows.length)return {rows,sheet:sheet.name}
  }
- throw Error(['Check Replacement headers and data.','Expected two Item columns with data.','Expected a Customer column with data.'][i])
+ throw Error(['Check Replacement headers and data.','Expected two Item columns with data.','Expected a Customer column with data.','Expected Kit Codes and Items columns.'][i])
 }
 const motion=()=>matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'
 function showResults(){
@@ -170,22 +170,24 @@ let output=[]
 function refresh(){
  output=[]
  $('save').disabled=true
- $('run').disabled=!data.every(Boolean)
- $('status').textContent=data.filter(Boolean).length+' of 3 files loaded · .xlsx or .xlsm'
+ $('run').disabled=!data.slice(0,3).every(Boolean)||data[3]===false
+ $('status').textContent=data.slice(0,3).filter(Boolean).length+' of 3 required files loaded · .xlsx or .xlsm'
  $('summary').textContent='Generate a preview to review item matches and tracking lines.'
  $('issues').replaceChildren()
  $('preview').replaceChildren()
 }
-;['Replacement','ItemList','CustomerList'].forEach((title,i)=>{
+;['Replacement','ItemList','CustomerList','Kitcode (optional)'].forEach((title,i)=>{
  const box=document.createElement('label')
  const paths=['M3 7l9-5 9 5v10l-9 5-9-5zM3 7l9 5 9-5M12 12v10M7.5 4.5l9 5','M4 3h16v18H4zM4 9h16M4 15h16M10 9v12','M15 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0M3 21v-2a8 6 0 0 1 16 0v2M18 4q6 4 0 7M20 14q3 1 3 6']
+ paths.push(paths[0])
  box.innerHTML='<svg width="36" height="36" viewBox="0 0 24 24" stroke="#007a70" fill="none" stroke-width="1.5" stroke-linejoin="round"><path d="'+paths[i]+'"/></svg><b>'+title+'</b><span>Drop workbook here</span><div class="choose">Choose file</div><input type="file" accept=".xlsx,.xlsm">'
  $('files').append(box)
  const input=box.querySelector('input'),msg=box.querySelector('span')
+ if(i===3)msg.textContent='Expand kits into individual items'
  async function load(file){
   if(!file)return
   const v=++versions[i]
-  data[i]=null
+  data[i]=i===3?false:null
   refresh()
   box.className=''
   msg.textContent='Reading…'
@@ -206,7 +208,14 @@ function refresh(){
 })
 $('reset').onclick=()=>location.reload()
 refresh()
-function convert([orders,items,customers]){
+function convert([orders,items,customers,kits=[]]){
+ const components=new Map()
+ for(const [kit,part] of kits){
+  if(!kit||!part)continue
+  const id=key(kit)
+  if(!components.has(id))components.set(id,[])
+  components.get(id).push(part)
+ }
  const catalog=new Map(items.map(([code,name])=>[key(code),name]))
  const accounts=new Map(customers.map(([name])=>[key(name),name]))
  let skipped=0,lines=[],warnings=[],count=0
@@ -219,21 +228,30 @@ function convert([orders,items,customers]){
   if(unsafe)warn('Excel may have rounded the tracking number. Check the original and store as text.')
   if(!date)warn('Missing order date.')
   const base=[ref,match||fallback,date,'Accounts Receivable']
-  const codes=raw.replace(/SD/gi,'V').replace(/-1/g,'').trim()
+  const codes=raw.replace(/SD(?=\d)/gi,'V').replace(/(V\d+)-[123](?!\d)/gi,'$1').trim()
   const parts=codes.split(/\s*[,;+/|\r\n]+\s*|(?<=\d)\s*(?=V\d)/i).filter(Boolean)
   let added=false
   for(const part of parts){
    const parsed=part.trim().match(/^([a-z0-9_.-]+?)(?:\s*[x×]\s*(\d+))?$/i)
    if(!parsed||parsed[2]==='0'){warn('Skipped invalid item '+part);continue}
-   const [,code,qty='1']=parsed,name=catalog.get(key(code))
-   if(!name)warn('Blank LineItem for unknown code '+code)
-   lines.push([...base,'Original Skubana Order #'+original,buyer||null,'Replacement Order',null,null,null,null,'Non',name||null,String(Number(qty)),null,'0','0','Non','FALSE',raw])
-   added=true
+   const [,sku,units='1']=parsed
+   const partsList=components.get(key(sku))
+   const entries=partsList?.map(item=>item.match(/^([a-z0-9_.-]+?)(?:\s*[x×]\s*(\d+))?$/i))
+   const expanded=entries?.every(m=>m&&Number(m[2]??1))
+   if(entries&&!expanded){
+    warn('Invalid kit components for '+sku+'. Keeping the original item.')
+   }
+
+   if(!expanded && /^K\d+$/i.test(sku) && !catalog.has(key(sku)))warn('Check Kitcode for '+sku)
+   for(const [,code,multiplier='1'] of expanded?entries:[[null,sku]]){
+    const qty=Number(units)*Number(multiplier),name=catalog.get(key(code))
+    if(!name)warn('Blank LineItem for unknown code '+code)
+    lines.push([...base,'Original Skubana Order #'+original,buyer||null,'Replacement Order',null,null,null,null,'Non',name||null,String(Number(qty)),null,'0','0','Non','FALSE',raw])
+    lines.push([...base,...Array(10).fill(null),'Tracking: #'+track,null,null,null,'FALSE',null])
+    added=true
+   }
   }
-  if(added){
-   count++
-   if(track)lines.push([...base,...Array(10).fill(null),'Tracking: #'+track,null,null,null,'FALSE',null])
-  }
+  if(added)count++
  }
  lines.sort((a,b)=>a[0].localeCompare(b[0],'en',{numeric:true})||(a[14]||'').localeCompare(b[14]||''))
  return {lines,warnings,count,skipped}
@@ -242,7 +260,8 @@ $('run').onclick=()=>{
  refresh()
  const {lines,warnings,count,skipped}=convert(data)
  output=lines
- $('summary').textContent=count+' replacement rows included · '+skipped+' already entered · '+lines.length+' export lines'+(lines.length>100?' · Showing first 100':'')
+ const range=lines.length?'Orders '+lines[0][0]+' – '+lines[lines.length-1][0]+' · ':''
+ $('summary').textContent=range+count+' replacement rows included · '+skipped+' already entered · '+lines.length+' export lines'+(lines.length>100?' · Showing first 100':'')
  if(warnings.length){
   const d=document.createElement('details')
   d.innerHTML='<summary>'+warnings.length+' issues to review</summary>'
